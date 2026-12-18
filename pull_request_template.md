@@ -4,7 +4,7 @@
 
 ## Verificación
 
-<!-- Qué se corrió en local antes del push: tests, gates de seguridad, build, pruebas manuales. -->
+<!-- Qué comprobaste antes del push, con el comando y su resultado: tests, gates de seguridad, build, pruebas a mano. Si lo escribió un agente, qué comprobó una persona por sí misma. Lo que no se pudo correr, dilo. -->
 
 ## Seguridad
 
